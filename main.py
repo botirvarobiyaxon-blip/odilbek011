@@ -2,7 +2,7 @@ from telebot import TeleBot
 import os
 
 # 8644893572:AAFt5UQJyetdNn2YJ8MvzmI5Qlx9yVQcooc
-TOKEN = os.getenv("")
+TOKEN = os.getenv("BOT_TOKEN")
 bot = TeleBot(TOKEN)
 
 
